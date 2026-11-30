@@ -83,6 +83,8 @@ return function(aris, o)
   bind(SUPER .. " + SHIFT + N", run("aris-shell ipc call notifications restore"), "Restore last notification")
   bind(SUPER .. " + CTRL + N", run("aris-shell ipc call notifications toggleDnd"), "Toggle do not disturb")
   bind(SUPER .. " + SHIFT + R", run("hyprctl reload"), "Reload Hyprland config")
+  bind(SUPER .. " + CTRL + Space", run("aris-wallpaper next"), "Next wallpaper")
+  bind(SUPER .. " + CTRL + SHIFT + Space", run("aris-wallpaper prev"), "Previous wallpaper")
 
   bind("Print", run("aris-screenshot region"), "Screenshot region")
   bind(SUPER .. " + SHIFT + S", run("aris-screenshot region"), "Screenshot region")
