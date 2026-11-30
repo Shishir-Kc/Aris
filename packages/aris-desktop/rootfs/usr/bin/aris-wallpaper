@@ -6,7 +6,7 @@
 set -euo pipefail
 
 state="${XDG_CONFIG_HOME:-$HOME/.config}/aris/wallpaper"
-fallback=/usr/share/aris/wallpapers/aris-default.png
+fallback=/usr/share/aris/wallpapers/03-katana.png
 
 set_wallpaper() {
   mkdir -p -- "${state%/*}"

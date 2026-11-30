@@ -18,7 +18,7 @@ Scope {
   property string password: ""
   property string status: ""
   property bool checking: false
-  property string wallpaper: "/usr/share/aris/wallpapers/aris-default.png"
+  property string wallpaper: "/usr/share/aris/wallpapers/03-katana.png"
 
   function lock() {
     if (Session.live) return
@@ -66,7 +66,7 @@ Scope {
 
   Process {
     id: wallpaperReader
-    command: ["sh", "-c", "f=$(readlink -f -- \"${XDG_CONFIG_HOME:-$HOME/.config}/aris/wallpaper\" 2>/dev/null); [ -f \"$f\" ] && echo \"$f\" || echo /usr/share/aris/wallpapers/aris-default.png"]
+    command: ["sh", "-c", "f=$(readlink -f -- \"${XDG_CONFIG_HOME:-$HOME/.config}/aris/wallpaper\" 2>/dev/null); [ -f \"$f\" ] && echo \"$f\" || echo /usr/share/aris/wallpapers/03-katana.png"]
     stdout: StdioCollector { onStreamFinished: root.wallpaper = text.trim() }
   }
 

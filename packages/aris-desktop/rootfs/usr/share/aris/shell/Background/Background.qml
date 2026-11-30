@@ -13,7 +13,7 @@ PanelWindow {
   screen: modelData
 
   readonly property string statePath: (Quickshell.env("XDG_CONFIG_HOME") || (Quickshell.env("HOME") + "/.config")) + "/aris/wallpaper"
-  readonly property string fallback: "/usr/share/aris/wallpapers/aris-default.png"
+  readonly property string fallback: "/usr/share/aris/wallpapers/03-katana.png"
   property string source: ""
 
   function reload() {
