@@ -70,7 +70,7 @@ if ((headless)); then
   args+=(-display egl-headless -vnc 127.0.0.1:5)
   echo "VNC: 127.0.0.1:5905"
 else
-  args+=(-display gtk,gl=on)
+  args+=(-display "gtk,gl=on,grab-on-hover=on") # so SUPER binds reach the guest, not the host
 fi
 
 exec qemu-system-x86_64 "${args[@]}"
